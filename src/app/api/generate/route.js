@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { createClient } from "@/lib/supabase/server";
 import { generateWebsiteHtml } from "@/lib/gemini";
-
+export const maxDuration = 60;
 function extractTitle(html, fallbackPrompt) {
   const match = html.match(/<title>([^<]+)<\/title>/i);
   if (match && match[1]) {
